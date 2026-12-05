@@ -1,0 +1,51 @@
+{
+  "algorithm": "KNN",
+  "classification": {
+    "sklearn_baseline": {
+      "accuracy": 0.8888888888888888,
+      "balanced_accuracy": 0.746031746031746,
+      "f1_macro": 0.8180339985218034,
+      "f1_weighted": 0.8798226164079822
+    },
+    "sklearn_improved": {
+      "accuracy": 0.9444444444444444,
+      "balanced_accuracy": 0.906571985519354,
+      "f1_macro": 0.9197860962566845,
+      "f1_weighted": 0.9442605324958265
+    },
+    "custom_baseline": {
+      "accuracy": 0.8888888888888888,
+      "balanced_accuracy": 0.746031746031746,
+      "f1_macro": 0.8180339985218034,
+      "f1_weighted": 0.8798226164079822
+    },
+    "custom_improved": {
+      "accuracy": 0.9444444444444444,
+      "balanced_accuracy": 0.906571985519354,
+      "f1_macro": 0.9197860962566845,
+      "f1_weighted": 0.9442605324958265
+    }
+  },
+  "regression": {
+    "sklearn_baseline": {
+      "rmse": 7.852427846018267,
+      "mae": 5.234615384615386,
+      "r2": 0.6112648869893528
+    },
+    "sklearn_improved": {
+      "rmse": 6.837281071839096,
+      "mae": 4.801103297693113,
+      "r2": 0.7052778825115049
+    },
+    "custom_baseline": {
+      "rmse": 7.8524278460182675,
+      "mae": 5.234615384615386,
+      "r2": 0.6112648869893527
+    },
+    "custom_improved": {
+      "rmse": 6.837680465919326,
+      "mae": 4.8020084942846655,
+      "r2": 0.705243449611709
+    }
+  }
+}

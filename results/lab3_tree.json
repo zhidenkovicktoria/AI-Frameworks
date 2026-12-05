@@ -1,0 +1,51 @@
+{
+  "algorithm": "Решающее дерево",
+  "classification": {
+    "sklearn_baseline": {
+      "accuracy": 0.8333333333333334,
+      "balanced_accuracy": 0.8927875243664717,
+      "f1_macro": 0.8067891188095792,
+      "f1_weighted": 0.839882197938464
+    },
+    "sklearn_improved": {
+      "accuracy": 0.8333333333333334,
+      "balanced_accuracy": 0.8927875243664717,
+      "f1_macro": 0.8067891188095792,
+      "f1_weighted": 0.839882197938464
+    },
+    "custom_baseline": {
+      "accuracy": 0.9074074074074074,
+      "balanced_accuracy": 0.9278752436647174,
+      "f1_macro": 0.8828707041576545,
+      "f1_weighted": 0.9092816230072898
+    },
+    "custom_improved": {
+      "accuracy": 0.9074074074074074,
+      "balanced_accuracy": 0.9278752436647174,
+      "f1_macro": 0.8828707041576545,
+      "f1_weighted": 0.9092816230072898
+    }
+  },
+  "regression": {
+    "sklearn_baseline": {
+      "rmse": 8.311067690366032,
+      "mae": 5.773076923076923,
+      "r2": 0.564528737291583
+    },
+    "sklearn_improved": {
+      "rmse": 7.070022557725318,
+      "mae": 5.042009146650451,
+      "r2": 0.6848716608059755
+    },
+    "custom_baseline": {
+      "rmse": 8.22570577986613,
+      "mae": 5.68701923076923,
+      "r2": 0.5734281380722507
+    },
+    "custom_improved": {
+      "rmse": 7.148260791974962,
+      "mae": 5.0643732388917195,
+      "r2": 0.6778585279391798
+    }
+  }
+}

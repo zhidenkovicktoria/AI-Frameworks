@@ -1,0 +1,51 @@
+{
+  "algorithm": "Градиентный бустинг",
+  "classification": {
+    "sklearn_baseline": {
+      "accuracy": 0.9074074074074074,
+      "balanced_accuracy": 0.9278752436647174,
+      "f1_macro": 0.8813083833228877,
+      "f1_weighted": 0.9104067806726952
+    },
+    "sklearn_improved": {
+      "accuracy": 0.9074074074074074,
+      "balanced_accuracy": 0.8996101364522416,
+      "f1_macro": 0.8772875816993464,
+      "f1_weighted": 0.909377269426289
+    },
+    "custom_baseline": {
+      "accuracy": 0.9074074074074074,
+      "balanced_accuracy": 0.8501810080757449,
+      "f1_macro": 0.8701678438520544,
+      "f1_weighted": 0.9063842265596652
+    },
+    "custom_improved": {
+      "accuracy": 0.8888888888888888,
+      "balanced_accuracy": 0.8025619604566973,
+      "f1_macro": 0.830818304502515,
+      "f1_weighted": 0.8841996210417263
+    }
+  },
+  "regression": {
+    "sklearn_baseline": {
+      "rmse": 6.5716642157637715,
+      "mae": 4.396813982667322,
+      "r2": 0.7277320062901518
+    },
+    "sklearn_improved": {
+      "rmse": 6.7610371119149955,
+      "mae": 4.597502023529398,
+      "r2": 0.7118142506597205
+    },
+    "custom_baseline": {
+      "rmse": 6.389848085198473,
+      "mae": 4.396849414213744,
+      "r2": 0.7425891029495384
+    },
+    "custom_improved": {
+      "rmse": 6.602041441594193,
+      "mae": 4.611730638892533,
+      "r2": 0.7252090953081389
+    }
+  }
+}
